@@ -27,7 +27,7 @@ At **YNAP (Yoox Net-A-Porter)**, I administer Azure AD / Entra ID with MFA and C
 
 At YNAP I am the US lead for desktop support, manage the Google Admin console, Google Groups, permissions and Drive sharing, and use Gemini across Google Workspace daily.
 
-Currently pursuing CompTIA Security+ (exam scheduled November 2026). Targeting a fully remote IAM or Cloud Security Engineer role.
+Currently pursuing CompTIA Security+ (exam scheduled January 2027). Targeting a fully remote IAM or Cloud Security Engineer role.
 
 ---
 
