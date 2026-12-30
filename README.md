@@ -1,5 +1,5 @@
 <!-- SOURCE COPY of the LIVE profile README at github.com/abner-pena/abner-pena
-     Synced from live 2026-10-25. Security+ shown as exam scheduled November 2026,
+     Synced from live 2026-10-25. Security+ shown as exam scheduled January 2027,
      SC-300 references removed, W2 and contract badge, Google Workspace stack added.
      The live version is the source of truth, pull it down before editing, then push back. -->
 
@@ -78,7 +78,7 @@ Currently pursuing CompTIA Security+ (exam scheduled January 2027). Targeting a 
 
 [![Security+ Practice Quiz](https://img.shields.io/badge/Live%20App-Security%2B%20Practice%20Quiz-6f42c1?style=flat&logo=github)](https://abner-pena.github.io/SY0-701-Exam-Prep/)
 
-Built and deployed an [interactive Security+ SY0-701 practice quiz](https://github.com/abner-pena/SY0-701-Exam-Prep): timed exams, domain scoring, and instant answer explanations. Working toward CompTIA Security+ (exam scheduled November 2026); the IAM labs above double as hands-on exam prep.
+Built and deployed an [interactive Security+ SY0-701 practice quiz](https://github.com/abner-pena/SY0-701-Exam-Prep): timed exams, domain scoring, and instant answer explanations. Working toward CompTIA Security+ (exam scheduled January 2027); the IAM labs above double as hands-on exam prep.
 
 ---
 
